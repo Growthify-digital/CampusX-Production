@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Manage assignments | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/manage-assignments/manage-assignments.css" />
+    <script type="module" src="/manage-assignments/manage-assignments.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1><span data-i18n="assignments">Assignments</span></h1>
+          <p>Create work and review student submissions</p>
+        </div>
+        <button class="btn" data-go="/add-assignment/" id="create">
+          <span data-i18n="createAssignment">Create assignment</span>
+        </button>
+      </div>
+      <div id="coursework"></div>
+      <template id="assignment">
+        <article class="card">
+          <div class="row"><b class="title"></b><span class="badge"></span></div>
+          <p class="small muted card-description"></p>
+          <div class="submissions"></div>
+        </article>
+      </template>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

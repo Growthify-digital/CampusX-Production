@@ -1,0 +1,15 @@
+.vercel/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+node_modules/
+*.log
+*.sqlite*
+*.bundle
+*.zip
+.DS_Store
+CampusX-Claim*
+
+!.env.example
+.data/

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Attendance management | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/manage-attendance/manage-attendance.css" />
+    <script type="module" src="/manage-attendance/manage-attendance.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1>Attendance management</h1>
+          <p>Daily class and subject attendance</p>
+        </div>
+      </div>
+      <div id="teacher-panel" hidden>
+        <div class="card">
+          <form method="post">
+            <div class="formgrid">
+              <div class="field">
+                <label for="className">Class</label>
+                <select id="className" name="className">
+                  <option value="">All classes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="subjectId">Subject</label>
+                <select name="subjectId" id="subjectId" required></select>
+              </div>
+              <div class="field">
+                <label for="date">Date</label><input name="date" id="date" type="date" required />
+              </div>
+            </div>
+            <div class="section"><h2>Mark student status</h2></div>
+            <div id="roster"></div>
+            <template id="row">
+              <label class="row attendance-row">
+                <span><b class="small"></b><span class="muted small student-id"></span></span>
+                <select>
+                  <option>PRESENT</option>
+                  <option>ABSENT</option>
+                  <option>LATE</option>
+                  <option>EXCUSED</option>
+                </select>
+              </label>
+            </template>
+            <p class="notice">
+              Saving a new absence sends one SMS to the parent for this subject and date. Check the roster
+              before saving.
+            </p>
+            <button class="btn" type="submit">Save attendance</button>
+          </form>
+        </div>
+      </div>
+      <div class="section"><h2>Recent attendance</h2></div>
+      <div id="records"></div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

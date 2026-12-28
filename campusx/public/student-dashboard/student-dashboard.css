@@ -1,0 +1,6 @@
+.welcome {
+  overflow-wrap: anywhere;
+}
+#roll {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Publish notice | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/add-notice/add-notice.css" />
+    <script type="module" src="/add-notice/add-notice.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1>Publish notice</h1>
+          <p>Share an update with your college</p>
+        </div>
+      </div>
+      <div class="card">
+        <form method="post">
+          <div class="field"><label for="title">Title</label><input name="title" id="title" required /></div>
+          <div class="field">
+            <label for="body">Message</label><textarea name="body" id="body" required></textarea>
+          </div>
+          <button class="btn" type="submit">Publish notice</button>
+        </form>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

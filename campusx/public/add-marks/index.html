@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Enter marks | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/add-marks/add-marks.css" />
+    <script type="module" src="/add-marks/add-marks.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1 data-i18n="enterMarks">Enter marks</h1>
+          <p>Save subject-wise student results</p>
+        </div>
+        <button class="btn ghost" data-go="/manage-marks/">← Back</button>
+      </div>
+      <div class="card">
+        <form method="post">
+          <div class="field">
+            <label for="studentId">Student</label>
+            <select name="studentId" id="studentId" required></select>
+          </div>
+          <div class="field">
+            <label for="subjectId">Subject</label>
+            <select name="subjectId" id="subjectId" required></select>
+          </div>
+          <div class="field">
+            <label for="exam">Exam name</label>
+            <input name="exam" id="exam" required placeholder="Unit Test 1" />
+          </div>
+          <div class="formgrid">
+            <div class="field">
+              <label for="score">Marks obtained</label>
+              <input name="score" id="score" type="number" min="0" required />
+            </div>
+            <div class="field">
+              <label for="max">Maximum marks</label>
+              <input name="max" id="max" type="number" min="1" value="50" required />
+            </div>
+          </div>
+          <button class="btn" type="submit">Save marks</button>
+        </form>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

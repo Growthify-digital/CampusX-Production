@@ -1,0 +1,167 @@
+.landing {
+  max-width: 1180px;
+  margin: auto;
+  padding: 18px 15px 50px;
+}
+.landingnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 0 20px;
+}
+.hero {
+  background: linear-gradient(130deg, #111b38, #3459c5);
+  color: #fff;
+  border-radius: 24px;
+  padding: 36px 24px;
+}
+.hero h1 {
+  font-size: 32px;
+  line-height: 1.12;
+  margin: 16px 0 12px;
+}
+.hero p {
+  font-size: 14px;
+  color: #d5def7;
+  line-height: 1.6;
+  max-width: 650px;
+}
+.featuregrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+  margin-top: 16px;
+}
+.feature {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+}
+.feature b {
+  font-size: 13px;
+  display: block;
+  margin: 6px 0 4px;
+}
+.feature p {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ===== Landing page details ===== */
+.hero-tagline {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+.hero-actions {
+  margin-top: 22px;
+}
+.hero-register {
+  background: #fff;
+  color: #315cf5;
+}
+.hero-apply {
+  background: rgba(255, 255, 255, 0.2);
+}
+.hero-login {
+  background: rgba(255, 255, 255, 0.14);
+}
+.feature-icon {
+  font-size: 23px;
+}
+.landing-footer {
+  text-align: center;
+  margin-top: 32px;
+}
+
+@media (min-width: 760px) {
+  .featuregrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .landing {
+    padding: 22px 28px;
+  }
+  .hero {
+    padding: 54px;
+  }
+  .hero h1 {
+    font-size: 46px;
+  }
+}
+
+.hero-login {
+  background: white;
+  color: #2448be;
+}
+.hero-actions .btn {
+  font-size: 14px;
+  padding: 12px 18px;
+}
+.hero .hero-tagline {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.hero h1 {
+  letter-spacing: -0.035em;
+}
+.feature b {
+  font-size: 15px;
+}
+.feature p {
+  font-size: 13px;
+}
+.landing .section h2 {
+  font-size: 18px;
+}
+.landing .section {
+  margin-top: 32px;
+}
+@media (min-width: 960px) {
+  .hero {
+    background:
+      url('/campus.svg') right 3% center/34% auto no-repeat,
+      linear-gradient(116deg, #101d44 0%, #203f94 65%, #4369de 100%);
+  }
+  .hero p,
+  .hero h1 {
+    max-width: 64%;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 3.65vw, 46px);
+  }
+  .hero p {
+    font-size: 16px;
+    max-width: 57%;
+  }
+  .feature {
+    padding: 20px;
+  }
+}
+@media (max-width: 560px) {
+  .landingnav {
+    align-items: center;
+  }
+  .landingnav > .actions {
+    margin-left: auto;
+  }
+  .landingnav [data-go^='/register-'] {
+    display: none;
+  }
+  .hero-actions .btn {
+    font-size: 13px;
+    padding: 11px 13px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .feature {
+    padding: 14px;
+  }
+  .feature p {
+    font-size: 12px;
+  }
+}

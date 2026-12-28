@@ -1,0 +1,6 @@
+#teacher-fields {
+  max-width: 32rem;
+}
+.subpanel .field:last-child {
+  margin-bottom: 0;
+}

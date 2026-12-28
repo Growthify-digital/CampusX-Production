@@ -1,0 +1,4 @@
+#records td:nth-child(2) {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+#records td:last-child {
+  white-space: nowrap;
+}
+#records td:nth-child(3) {
+  overflow-wrap: anywhere;
+}

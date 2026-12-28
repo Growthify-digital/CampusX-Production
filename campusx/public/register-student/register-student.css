@@ -1,0 +1,6 @@
+.loginbox select {
+  min-width: 0;
+}
+.subpanel input {
+  max-width: 100%;
+}

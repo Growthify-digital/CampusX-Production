@@ -1,0 +1,44 @@
+.student-signup {
+  margin-bottom: 6px;
+}
+.loginbox input {
+  min-width: 0;
+}
+.loginbox {
+  padding: clamp(22px, 5vw, 36px);
+}
+.loginbox p {
+  line-height: 1.6;
+}
+.loginbox .field label {
+  font-size: 13px;
+}
+.loginbox .btn {
+  font-size: 14px;
+}
+.separator {
+  color: var(--muted);
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-size: 12px;
+  margin: 18px 0;
+}
+.separator::before,
+.separator::after {
+  content: '';
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+#setup {
+  display: block;
+  margin: 14px auto 4px;
+}
+#auth-error {
+  background: var(--amber-bg);
+  color: var(--amber);
+}
+.loginbox .auth-submit {
+  margin-top: 4px;
+}

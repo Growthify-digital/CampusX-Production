@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Create assignment | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/add-assignment/add-assignment.css" />
+    <script type="module" src="/add-assignment/add-assignment.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1 data-i18n="createAssignment">Create assignment</h1>
+          <p>Publish coursework for your students</p>
+        </div>
+        <button class="btn ghost" data-go="/manage-assignments/">← Back</button>
+      </div>
+      <div class="card">
+        <form method="post">
+          <div class="field">
+            <label for="title">Title</label>
+            <input name="title" id="title" required placeholder="e.g. Unit 4 Practical" />
+          </div>
+          <div class="field">
+            <label for="subjectId">Subject</label>
+            <select name="subjectId" id="subjectId" required></select>
+          </div>
+          <div class="field">
+            <label for="description">Description</label>
+            <textarea
+              name="description"
+              id="description"
+              required
+              placeholder="Instructions for students..."
+            ></textarea>
+          </div>
+          <div class="field">
+            <label for="due">Due date</label><input name="due" id="due" type="date" required />
+          </div>
+          <button class="btn" type="submit">Publish assignment</button>
+        </form>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

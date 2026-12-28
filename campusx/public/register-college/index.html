@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>College registration | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/register-college/register-college.css" />
+    <script type="module" src="/register-college/register-college.js"></script>
+  </head>
+  <body>
+    <main class="loginpage" hidden>
+      <div class="row auth-toolbar">
+        <button class="linkbtn" data-go="/"><span data-i18n="backToSite">← Back to website</span></button>
+        <div class="ctrl-group" id="controls"></div>
+      </div>
+      <div class="loginbox">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <h1><span data-i18n="registerCollege">Register your college</span></h1>
+        <p>Submit your college details for Super Admin approval.</p>
+        <form method="post">
+          <div class="field">
+            <label for="name">College name *</label><input name="name" id="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Official email *</label><input name="email" id="email" type="email" required />
+          </div>
+          <div class="field"><label for="city">City *</label><input name="city" id="city" required /></div>
+          <div class="field">
+            <label for="phone">Admin mobile for SMS OTP *</label
+            ><input name="phone" id="phone" type="tel" required placeholder="+91 followed by 10 digits" />
+          </div>
+          <div class="field">
+            <label for="admin">Proposed college admin name *</label><input name="admin" id="admin" required />
+          </div>
+          <div class="field">
+            <label for="adminEmail">Admin email *</label>
+            <input name="adminEmail" id="adminEmail" type="email" required />
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label
+            ><input
+              type="password"
+              name="confirmPassword"
+              id="confirmPassword"
+              minlength="10"
+              maxlength="128"
+              required
+              placeholder="At least 10 characters"
+              autocomplete="new-password"
+            />
+          </div>
+          <div class="field">
+            <label for="password">Password</label
+            ><input
+              type="password"
+              name="password"
+              id="password"
+              minlength="10"
+              maxlength="128"
+              required
+              placeholder="At least 10 characters"
+              autocomplete="new-password"
+            />
+          </div>
+          <button class="btn auth-submit" type="submit">Submit application</button>
+        </form>
+        <p class="notice">Your application remains pending until reviewed by CampusX Super Admin.</p>
+        <button class="linkbtn" data-go="/login/">
+          Already have an account? <span data-i18n="login">Login</span>
+        </button>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+.attendance-row {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.student-id {
+  display: block;
+}
+.attendance-row select {
+  padding: 6px;
+  font-size: 12px;
+}

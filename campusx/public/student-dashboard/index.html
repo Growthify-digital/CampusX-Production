@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student dashboard | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/student-dashboard/student-dashboard.css" />
+    <script type="module" src="/student-dashboard/student-dashboard.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="welcome">
+        <small><span data-i18n="studentPortal">Student portal</span> · <span id="college"></span></small>
+        <h1><span data-i18n="hello">Hello</span>, <span id="student"></span> 👋</h1>
+        <p>
+          <span data-i18n="rollNumber">Roll Number</span>: <b id="roll"></b> ·
+          <span data-i18n="snapshot">Here is your academic snapshot.</span>
+        </p>
+      </div>
+      <div id="stats" class="grid"></div>
+      <div class="section">
+        <h2><span data-i18n="quickAccess">Quick access</span></h2>
+      </div>
+      <div class="actions">
+        <button class="btn" data-go="/attendance/"><span data-i18n="attendance">Attendance</span></button>
+        <button class="btn secondary" data-go="/assignments/">
+          <span data-i18n="assignments">Assignments</span>
+        </button>
+        <button class="btn secondary" data-go="/marks/"><span data-i18n="marks">Marks</span></button>
+      </div>
+      <div class="section">
+        <h2><span data-i18n="recentNotices">Recent notices</span></h2>
+        <button class="btn secondary" data-go="/notices/">
+          <span data-i18n="allNotices">All notices</span>
+        </button>
+      </div>
+      <div id="notices"></div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

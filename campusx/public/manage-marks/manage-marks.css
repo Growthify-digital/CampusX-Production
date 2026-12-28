@@ -1,0 +1,4 @@
+#records td:last-child {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

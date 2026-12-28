@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Attendance | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/attendance/attendance.css" />
+    <script type="module" src="/attendance/attendance.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1><span id="title">My attendance</span></h1>
+          <p><span id="description">Your recorded attendance</span></p>
+        </div>
+      </div>
+      <div id="stats" class="grid"></div>
+      <div class="card" id="progress-card">
+        <div class="row">
+          <b class="small"><span data-i18n="attendance">Attendance</span> Progress</b>
+          <span class="small" id="percentage"></span>
+        </div>
+        <progress class="progress" id="progress" max="100" aria-label="Attendance"></progress>
+      </div>
+      <div id="records"></div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

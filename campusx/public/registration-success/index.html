@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student account created | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/registration-success/registration-success.css" />
+    <script type="module" src="/registration-success/registration-success.js"></script>
+  </head>
+  <body>
+    <main class="loginpage" hidden>
+      <div class="row auth-toolbar">
+        <button class="linkbtn" data-go="/"><span data-i18n="backToSite">← Back to website</span></button>
+        <div class="ctrl-group" id="controls"></div>
+      </div>
+      <div class="loginbox">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <h1><span data-i18n="regSuccessTitle">Student Account Created ✓</span></h1>
+        <p>Your college must activate student and parent accounts before login.</p>
+        <div class="roll-highlight">
+          <span class="small"><span data-i18n="allocatedRoll">Allocated Roll Number</span></span>
+          <strong><span id="roll"></span></strong>
+        </div>
+        <p class="small">
+          <b>Name:</b> <span id="name"></span><br /><b>Student Email:</b> <span id="email"></span><br /><b
+            >Class:</b>
+          <span id="className"></span>
+        </p>
+        <div id="parent" class="notice" hidden>
+          ✓ Parent login created for <code id="parent-email"></code> with read-only access.
+        </div>
+        <button class="btn auth-submit" data-go="/login/">
+          <span data-i18n="goToLogin">Proceed to Login</span>
+        </button>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

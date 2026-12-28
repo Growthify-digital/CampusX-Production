@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>College Admin dashboard | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/admin-dashboard/admin-dashboard.css" />
+    <script type="module" src="/admin-dashboard/admin-dashboard.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1><span data-i18n="overview">Overview</span></h1>
+          <p><span id="college"></span></p>
+        </div>
+      </div>
+      <div id="stats" class="grid"></div>
+      <div class="section">
+        <h2><span data-i18n="quickAccess">Quick access</span></h2>
+      </div>
+      <div class="actions">
+        <button class="btn" data-go="/students/"><span data-i18n="students">Students</span></button>
+        <button class="btn secondary" data-go="/add-subject/">Add subject</button>
+        <button class="btn secondary" data-go="/manage-attendance/">
+          <span data-i18n="attendance">Attendance</span>
+        </button>
+        <button class="btn secondary" data-go="/add-notice/">Publish notice</button>
+      </div>
+      <div class="section">
+        <h2><span data-i18n="recentNotices">Recent notices</span></h2>
+      </div>
+      <div id="notices"></div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

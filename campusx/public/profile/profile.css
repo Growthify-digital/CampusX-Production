@@ -1,0 +1,7 @@
+#email,
+#name {
+  overflow-wrap: anywhere;
+}
+#roll {
+  font-variant-numeric: tabular-nums;
+}

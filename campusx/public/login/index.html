@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/login/login.css" />
+    <script type="module" src="/login/login.js"></script>
+  </head>
+  <body>
+    <main class="loginpage" hidden>
+      <div class="row auth-toolbar">
+        <button class="linkbtn" data-go="/"><span data-i18n="backToSite">← Back to website</span></button>
+        <div class="ctrl-group" id="controls"></div>
+      </div>
+      <div class="loginbox">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <h1><span data-i18n="welcomeBack">Welcome back</span></h1>
+        <p><span data-i18n="signInSub">Use your approved account, then verify your mobile by SMS.</span></p>
+        <div class="notice" id="auth-error" role="alert" hidden></div>
+        <button class="btn google" id="google" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path
+              fill="#4285f4"
+              d="M22.6 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.94a5.1 5.1 0 0 1-2.2 3.34v2.76h3.56c2.08-1.91 3.3-4.73 3.3-8.11Z"
+            />
+            <path
+              fill="#34a853"
+              d="M12 23c2.97 0 5.46-.98 7.29-2.65l-3.56-2.76A6.6 6.6 0 0 1 5.8 14.1H2.11v2.84A11 11 0 0 0 12 23Z"
+            />
+            <path fill="#fbbc05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.11a11 11 0 0 0 0 9.88Z" />
+            <path
+              fill="#ea4335"
+              d="M12 5.37c1.62 0 3.07.56 4.21 1.64l3.16-3.16A10.56 10.56 0 0 0 12 1a11 11 0 0 0-9.89 6.06L5.8 9.9A6.57 6.57 0 0 1 12 5.37Z"
+            />
+          </svg>
+          Continue with Google
+        </button>
+        <div class="separator">or use email</div>
+        <form method="post">
+          <div class="field">
+            <label for="email"><span data-i18n="email">Email</span></label>
+            <input
+              name="email"
+              id="email"
+              type="email"
+              autocomplete="username"
+              required
+              placeholder="you@college.edu"
+            />
+          </div>
+          <div class="field" id="password-block">
+            <label for="password"><span data-i18n="password">Password</span></label>
+            <input
+              name="password"
+              id="password"
+              autocomplete="current-password"
+              type="password"
+              required
+              placeholder="Password"
+            />
+          </div>
+          <button class="btn auth-submit" type="submit">Send SMS code →</button>
+        </form>
+        <button type="button" id="setup" class="linkbtn">First time as Super Admin? Set password</button>
+        <hr class="hr" />
+        <p class="student-signup">
+          <span data-i18n="newStudentQ">New student?</span>
+          <button class="linkbtn" data-go="/register-student/">
+            <span data-i18n="createAccount">Student Self-Register</span>
+          </button>
+        </p>
+        <p class="no-bottom-margin">
+          <span data-i18n="newCollegeQ">New college?</span>
+          <button class="linkbtn" data-go="/register-college/">
+            <span data-i18n="applyToCampusX">Apply to CampusX</span>
+          </button>
+        </p>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

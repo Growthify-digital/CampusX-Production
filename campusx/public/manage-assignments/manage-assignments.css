@@ -1,0 +1,6 @@
+.card-description {
+  white-space: pre-line;
+}
+.submissions {
+  overflow-wrap: anywhere;
+}

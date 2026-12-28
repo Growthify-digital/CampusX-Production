@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student registration | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/register-student/register-student.css" />
+    <script type="module" src="/register-student/register-student.js"></script>
+  </head>
+  <body>
+    <main class="loginpage" hidden>
+      <div class="row auth-toolbar">
+        <button class="linkbtn" data-go="/login/">← <span data-i18n="login">Login</span></button>
+        <div class="ctrl-group" id="controls"></div>
+      </div>
+      <div class="loginbox">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <h1><span data-i18n="studentRegTitle">Student Self-Registration</span></h1>
+        <p>
+          <span data-i18n="studentRegSub">Create your account. Your Roll Number will be auto-allocated.</span>
+        </p>
+        <form method="post">
+          <div class="field">
+            <label for="name"><span data-i18n="fullName">Full name</span> *</label>
+            <input name="name" id="name" required placeholder="e.g. Amit Deshmukh" />
+          </div>
+          <div class="field">
+            <label for="email"><span data-i18n="email">Email</span> *</label>
+            <input name="email" id="email" type="email" required placeholder="amit@student.edu" />
+          </div>
+          <div class="field">
+            <label for="mobile">Personal mobile for SMS OTP *</label
+            ><input
+              type="tel"
+              name="mobile"
+              id="mobile"
+              autocomplete="tel"
+              required
+              placeholder="+91 followed by 10 digits"
+            />
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label
+            ><input
+              type="password"
+              name="confirmPassword"
+              id="confirmPassword"
+              minlength="10"
+              maxlength="128"
+              required
+              placeholder="At least 10 characters"
+              autocomplete="new-password"
+            />
+          </div>
+          <div class="field">
+            <label for="password">Password</label
+            ><input
+              type="password"
+              name="password"
+              id="password"
+              minlength="10"
+              maxlength="128"
+              required
+              placeholder="At least 10 characters"
+              autocomplete="new-password"
+            />
+          </div>
+
+          <div class="field">
+            <label for="collegeId"><span data-i18n="collegeLabel">Select college</span> *</label>
+            <select id="collegeId" name="collegeId" required></select>
+          </div>
+          <div class="field">
+            <label for="className"><span data-i18n="classLabel">Class / Division</span> *</label>
+            <input name="className" id="className" required placeholder="Class and division" />
+          </div>
+          <div class="field">
+            <label for="phone"><span data-i18n="parentMobile">Parent mobile number</span> *</label>
+            <input
+              name="phone"
+              id="phone"
+              type="tel"
+              maxlength="25"
+              required
+              placeholder="10-digit mobile number"
+            />
+          </div>
+
+          <p id="no-colleges" class="notice" hidden>
+            Ask your college to register first. It must be approved before you can sign up.
+          </p>
+          <label class="permission"
+            ><input type="checkbox" name="consent" required /> The parent has agreed to receive attendance
+            alerts at this number.</label
+          >
+          <div class="subpanel">
+            <div class="subpanel-title">
+              👨‍👩‍👧 <span data-i18n="parentAccessTitle">Parent Login Access (Direct Allocation)</span>
+            </div>
+            <p class="small muted parent-hint">
+              <span data-i18n="parentHint"
+                >Enter parent email & password to automatically create a read-only Parent portal linked
+                strictly to this student.</span
+              >
+            </p>
+            <div class="field">
+              <label for="parentEmail"><span data-i18n="parentEmail">Parent Email</span></label>
+              <input name="parentEmail" id="parentEmail" type="email" placeholder="parent@email.com" />
+            </div>
+            <div class="field">
+              <label for="confirmParentPassword">Confirm parent password</label
+              ><input
+                type="password"
+                name="confirmParentPassword"
+                id="confirmParentPassword"
+                minlength="10"
+                maxlength="128"
+                placeholder="At least 10 characters"
+                autocomplete="new-password"
+              />
+            </div>
+            <div class="field">
+              <label for="parentPassword">Parent password</label
+              ><input
+                type="password"
+                name="parentPassword"
+                id="parentPassword"
+                minlength="10"
+                maxlength="128"
+                placeholder="At least 10 characters"
+                autocomplete="new-password"
+              />
+            </div>
+          </div>
+
+          <button class="btn auth-submit" type="submit">
+            <span data-i18n="createStudentBtn">Create Student Account</span>
+          </button>
+        </form>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

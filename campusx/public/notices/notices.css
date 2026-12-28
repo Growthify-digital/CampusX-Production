@@ -1,0 +1,4 @@
+#notices .card-description {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}

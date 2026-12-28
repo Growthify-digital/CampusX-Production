@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My profile | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/profile/profile.css" />
+    <script type="module" src="/profile/profile.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1><span data-i18n="myProfile">My profile</span></h1>
+          <p>Account information</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3 id="name"></h3>
+        <p class="muted small" id="email"></p>
+        <span class="badge" id="role"></span>
+        <hr class="hr" />
+        <p class="small" id="linked" hidden>
+          <b><span data-i18n="linkedChild">Linked child</span>:</b> <span id="child"></span>
+        </p>
+        <div id="student" hidden>
+          <p class="small">
+            <b><span data-i18n="rollNumber">Roll Number</span>:</b>
+            <span class="badge green" id="roll"></span>
+          </p>
+          <p class="small"><b>Class:</b> <span id="class"></span></p>
+        </div>
+        <p class="small"><b>College:</b> <span id="college"></span></p>
+        <p class="small">
+          <b><span data-i18n="status">Status</span>:</b> <span id="status"></span>
+        </p>
+      </div>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

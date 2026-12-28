@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Verify mobile | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/verify/verify.css" />
+    <script type="module" src="/verify/verify.js"></script>
+  </head>
+  <body>
+    <main class="loginpage" hidden>
+      <div class="row auth-toolbar">
+        <button class="linkbtn" data-go="/login/"><span>← Back to sign in</span></button>
+        <div class="ctrl-group" id="controls"></div>
+      </div>
+      <div class="loginbox">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <h1>Verify your mobile</h1>
+        <p id="sent"></p>
+        <form method="post">
+          <div class="field">
+            <label for="code">SMS verification code</label
+            ><input
+              id="code"
+              name="code"
+              type="text"
+              pattern="[0-9]{4,10}"
+              inputmode="numeric"
+              maxlength="10"
+              autocomplete="one-time-code"
+              required
+              autofocus
+              placeholder="••••••"
+            />
+          </div>
+          <fieldset id="passwords" hidden disabled>
+            <legend>Set your Super Admin password</legend>
+            <div class="field">
+              <label for="confirmPassword">Confirm password</label
+              ><input
+                type="password"
+                name="confirmPassword"
+                id="confirmPassword"
+                minlength="10"
+                maxlength="128"
+                required
+                placeholder="At least 10 characters"
+                autocomplete="new-password"
+              />
+            </div>
+            <div class="field">
+              <label for="password">Password</label
+              ><input
+                type="password"
+                name="password"
+                id="password"
+                minlength="10"
+                maxlength="128"
+                required
+                placeholder="At least 10 characters"
+                autocomplete="new-password"
+              />
+            </div>
+          </fieldset>
+          <button class="btn auth-submit" type="submit">Verify and sign in →</button>
+        </form>
+        <p class="small">The code expires in 5 minutes. Keep it private.</p>
+        <button class="linkbtn" data-go="/login/">Start again</button>
+      </div>
+    </main>
+  </body>
+</html>

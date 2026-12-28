@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Assignments | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/assignments/assignments.css" />
+    <script type="module" src="/assignments/assignments.js"></script>
+  </head>
+  <body>
+    <main class="content" hidden>
+      <div class="pagehead">
+        <div>
+          <h1>
+            <span id="title"><span data-i18n="assignments">Assignments</span></span>
+          </h1>
+          <p><span id="description">View and submit your coursework</span></p>
+        </div>
+      </div>
+      <div id="coursework"></div>
+      <template id="assignment">
+        <article class="card">
+          <div class="row">
+            <span class="badge amber subject"></span>
+            <span class="badge status"></span>
+          </div>
+          <h3 class="assignment-title"></h3>
+          <p class="small muted instructions"></p>
+          <p class="small assignment-due">Due <span class="due"></span></p>
+          <p class="small submission" hidden></p>
+          <form method="post" hidden>
+            <div class="field">
+              <label
+                >Submission file name / link<input
+                  name="file"
+                  placeholder="e.g. assignment-unit3.pdf"
+                  required
+              /></label>
+            </div>
+            <button type="submit" class="btn">Submit assignment</button>
+          </form>
+        </article>
+      </template>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

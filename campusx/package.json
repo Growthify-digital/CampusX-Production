@@ -1,0 +1,22 @@
+{
+  "name": "campusx",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local scripts/serve.mjs",
+    "db:init": "node --env-file-if-exists=.env.local scripts/init.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "google-auth-library": "^10.9.1",
+    "pg": "^8.23.1",
+    "twilio": "^5.13.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.16"
+  }
+}

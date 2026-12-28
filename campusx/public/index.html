@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="CampusX Smart Campus Platform — Manage attendance, assignments, marks, parent portals, and multi-college operations in one place."
+    />
+    <title>Smart Campus Platform | CampusX</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/home.css" />
+    <script type="module" src="/home.js"></script>
+  </head>
+  <body>
+    <main class="landing" hidden>
+      <div class="landingnav">
+        <div class="brand">
+          <div class="mark">C</div>
+          CampusX
+        </div>
+        <div class="actions">
+          <div class="ctrl-group" id="controls"></div>
+          <button class="linkbtn" data-go="/register-student/">
+            <span data-i18n="studentSignUp">Student Self-Register</span>
+          </button>
+          <button class="linkbtn" data-go="/register-college/">
+            <span data-i18n="registerCollege">Register your college</span>
+          </button>
+          <button class="btn" data-go="/login/"><span data-i18n="login">Login</span></button>
+        </div>
+      </div>
+      <section class="hero">
+        <span class="badge hero-tagline"><span data-i18n="tagline">SMART CAMPUS · ONE PLATFORM</span></span>
+        <h1 id="headline">
+          <span data-i18n="heroTitle">Every campus.<br />One connected experience.</span>
+        </h1>
+        <p>
+          <span data-i18n="heroDesc"
+            >Teachers can record attendance, share assignments and publish marks. Students and parents can
+            follow their progress in one place.</span
+          >
+        </p>
+        <div class="actions hero-actions">
+          <button class="btn hero-register" data-go="/register-student/">
+            <span data-i18n="studentSignUp">Student Self-Register</span> →
+          </button>
+          <button class="btn hero-apply" data-go="/register-college/">
+            <span data-i18n="registerCollege">Register your college</span>
+          </button>
+          <button class="btn hero-login" data-go="/login/"><span data-i18n="signIn">Sign in</span></button>
+        </div>
+      </section>
+      <div class="section">
+        <h2><span data-i18n="featuresHeading">Everything your campus needs</span></h2>
+      </div>
+      <div class="featuregrid">
+        <div class="feature">
+          <div class="feature-icon">📅</div>
+          <b><span data-i18n="attendance">Attendance</span></b>
+          <p>Track attendance by class and subject with live percentages.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">✉️</div>
+          <b>Parent SMS</b>
+          <p>Notify parents by SMS when a teacher marks a student absent.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📂</div>
+          <b><span data-i18n="assignments">Assignments</span></b>
+          <p>Publish coursework, collect submissions, and track pending work.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📊</div>
+          <b><span data-i18n="marks">Marks</span></b>
+          <p>Manage subjects, exams, and student performance analytics.</p>
+        </div>
+      </div>
+      <div class="section">
+        <h2><span data-i18n="rolesHeading">Built for every role</span></h2>
+      </div>
+      <div class="featuregrid">
+        <div class="feature">
+          <div class="feature-icon">🛡️</div>
+          <b>Super Admin</b>
+          <p>Approve and manage registered colleges across CampusX.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🏫</div>
+          <b>College Admin</b>
+          <p>Manage students, teachers, subjects, and notices.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">👩‍🏫</div>
+          <b><span data-i18n="teachers">Teachers</span></b>
+          <p>Take attendance, create assignments, and enter marks.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">👨‍👩‍👧</div>
+          <b>Student & Parent</b>
+          <p>Students can review their progress. Parents get a private view of their child’s records.</p>
+        </div>
+      </div>
+      <p class="muted small landing-footer">© 2026 CampusX · Smart Campus Management</p>
+    </main>
+    <noscript>Please enable JavaScript to use CampusX.</noscript>
+  </body>
+</html>

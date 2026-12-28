@@ -1,0 +1,3 @@
+#records td:nth-last-child(-n + 2) {
+  font-variant-numeric: tabular-nums;
+}
